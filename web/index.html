@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Palm Harbor — talk to anyone</title>
+<link rel="stylesheet" href="/web/style.css">
+<script type="importmap">{"imports":{
+  "three":"https://unpkg.com/three@0.170.0/build/three.module.js",
+  "three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"
+}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="loading"><div>PALM HARBOR</div><span id="loadtxt">loading the city…</span></div>
+
+<div id="hud">
+  <div id="wallet">$100</div>
+  <div id="stars"></div>
+</div>
+
+<div id="radar"><canvas id="map" width="440" height="440"></canvas></div>
+<div id="bars"><div class="bar hp"><i></i></div><div class="bar ar"><i></i></div></div>
+
+<div id="feed"><div class="feed-head">AGENT TRAFFIC <span>MCP · A2A</span></div><div id="feed-list"></div></div>
+
+<div id="phone"></div>
+<div id="banner"><small></small><div></div></div>
+
+<div id="hint"></div>
+<div id="subtitle"></div>
+
+<form id="typebox" hidden><input id="typed" autocomplete="off" placeholder="Say something…"></form>
+
+<div id="help">WASD move · Shift run · drag to look · <b>F</b> car · hold <b>V</b> talk · <b>Enter</b> type · <b>Shift+R</b> new take</div>
+
+<script type="module" src="/web/game.js"></script>
+</body>
+</html>

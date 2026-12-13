@@ -1,0 +1,15 @@
+[project]
+name = "palm-harbor"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+    "openai>=3.68.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "strands-agents-tools>=0.9.0",
+    "strands-agents[a2a,anthropic]>=1.69.0",
+    "uvicorn>=0.56.0",
+]
